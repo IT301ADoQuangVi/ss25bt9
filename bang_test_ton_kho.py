@@ -35,7 +35,7 @@ WEAK = [(([('SP01', 2), ('SP02', 9)], 5), ['SP01']), (([('SP01', 1), ('SP02', 3)
 
 CASES = [
     (([], 5), []),  # Nhóm rỗng; bắt bản lỗi 3 vì min() trên stock rỗng báo ValueError.
-    ([("A", 9)], 5), []),  # Nhóm một phần tử và không tồn tại; kiểm tra hàng tồn lớn hơn ngưỡng.
+    (([("A", 9)], 5), []),  # Nhóm một phần tử và không tồn tại; kiểm tra hàng tồn lớn hơn ngưỡng.
     (([("A", 5), ("B", 1), ("C", 1)], 5), ["B", "C"]),  # Nhóm có trùng và đã xếp; bắt bản lỗi 1 do tồn đúng bằng threshold.
     (([("B", 0), ("A", 2)], 5), ["A", "B"]),  # Nhóm đảo ngược; bắt bản lỗi 2 do sai thứ tự và bản lỗi 4 do bỏ hàng tồn 0.
     (([("A", 1)], 5), ["A"]),  # Nhóm một phần tử; kiểm tra trường hợp có hàng cần lọc.
